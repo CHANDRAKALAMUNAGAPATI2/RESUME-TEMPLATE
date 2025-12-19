@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.parent {
+    display: flex;
+}
+
+.child1 {
+    width: 30%;
+    background-color: rgba(137, 177, 175, 0.1);
+    padding: 30px;
+    box-shadow: 1px 1px 5px black;
+    margin: 30px 0px 10px;
+}
+
+.child2 {
+    width: 70%;
+    background-color: rgba(137, 177, 175, 0.1);
+    padding: 30px;
+    margin-top: 4px;
+}
+
+.child11,
+.child12 {
+    box-shadow: 1px 0px 5px black;
+    margin-bottom: 16px;
+}
+
+.child1 img {
+    height: 250px;
+    width: 350px;
+    position: relative;
+    margin-left: 0
+}
+
+.name {
+    position: absolute;
+    top: 235px
+}
+
+.details1 p {
+    color: rgb(98, 95, 95);
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.details h2 {
+    color: rgb(3, 58, 22);
+    margin: 10px 0px 30px
+}
+
+.skills {
+    border-top: 2px gray solid;
+}
+
+.range {
+    background-color: #009688;
+    width: 300px;
+    height: 20px;
+    border-radius: 30px;
+    text-align: center;
+    color: white;
+    margin: 10px 0px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.child2 {
+    display: flex;
+    flex-direction: column;
+    height: 1100px;
+    margin-bottom: 10px;
+}
+
+.sub {
+    height: 150px;
+    background-color: rgba(137, 177, 175, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 10px;
+    margin-bottom: 3px;
+}
+
+.sub h2 {
+    color: rgb(157, 150, 150);
+
+}
+
+.sub .date {
+    color: rgb(19, 100, 99);
+    font-size: 18px;
+    font-weight: bolder;
+}
+
+.sub p {
+    color: rgba(0, 0, 0, 0.645);
+    font-size: 17px;
+}
+
+.experiance,
+.education {
+    color: gray;
+    font-size: 40px;
+    margin: 5px 0px 20px;
+}
+
+.footer {
+    text-align: center;
+    background-color: rgb(19, 100, 99, 0.8);
+    padding: 20px;
+    color: white
+}
+.footer a {
+    color: white;
+}
